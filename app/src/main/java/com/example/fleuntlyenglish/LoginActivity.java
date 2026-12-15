@@ -76,9 +76,13 @@ public class LoginActivity extends AppCompatActivity {
                     btnLogin.setEnabled(true);
 
                     if (valid) {
+                        getSharedPreferences("FluentlyEnglish", MODE_PRIVATE)
+                                .edit()
+                                .putString("USER_EMAIL", learner.getEmail())
+                                .apply();
                         Intent intent = new Intent(
                                 LoginActivity.this,
-                                ProfileActivity.class
+                                LevelsActivity.class
                         );
 
                         intent.putExtra("name", learner.getName());

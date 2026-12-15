@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose Your English Level"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/btnMyProfile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Profile"
+            android:layout_marginBottom="15dp"/>
+        <Button
+            android:id="@+id/btnFavorites"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Favorites"
+            android:layout_marginBottom="15dp" />
+
+        <Button
+            android:id="@+id/btnA1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A1 - Beginner"
+            android:layout_marginBottom="15dp"/>
+
+
+        <Button
+            android:id="@+id/btnA2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A2 - Elementary"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnB1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="B1 - Intermediate"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnB2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="B2 - Upper Intermediate"/>
+
+    </LinearLayout>
+</ScrollView>
